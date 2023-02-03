@@ -7,3 +7,9 @@ TODO
 TODO
 # Testing 
 TODO
+# Members
+| Name         | CCID        | GitHub Username
+| ------------ | ----------- | ---------------
+| Thomas Huynh | dhuynh      | thomassuu
+| ------------ | ----------- | ---------------
+
