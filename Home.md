@@ -8,8 +8,8 @@ TODO
 # Testing 
 TODO
 # Members
-| Name | CCID | GitHub Username |
-| :--- | :--- | --------------- |
+| Name  | CCID  | GitHub Username  |
+| :---: | :---: | :--------------: |
 | Thomas Huynh | dhuynh | thomassuu |
 | Francis Sepnio Jr. | sepniojr | sepniojr |
 | Brett Liu | btliu | PolarisStarnor |
