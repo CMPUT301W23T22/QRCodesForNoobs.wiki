@@ -8,14 +8,11 @@ TODO
 # Testing 
 TODO
 # Members
-| Name                       | CCID               | GitHub Username
-| -------------------------- | ------------------ | ---------------
-| Thomas Huynh               | dhuynh             | thomassuu
-| -------------------------- | ------------------ | ---------------
-| Francis Sepnio Jr.         | sepniojr           | sepniojr
-| -------------------------- | ------------------ | ---------------
-| Brett Liu                  | btliu              | PolarisStarnor
-| -------------------------- | ------------------ | ---------------
-| Reynel Michel Guerra-Pavez | guerrapa           | guerrapavez
+| Name | CCID | GitHub Username |
+| :--- | :--- | --------------- |
+| Thomas Huynh | dhuynh | thomassuu |
+| Francis Sepnio Jr. | sepniojr | sepniojr |
+| Brett Liu | btliu | PolarisStarnor |
+| Reynel Michel Guerra-Pavez | guerrapa | guerrapavez |
 
 
