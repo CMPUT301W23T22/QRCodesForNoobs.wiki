@@ -1,5 +1,6 @@
 # Scenario
-I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a new QR code and I use the phone camera to add the QR code. The QR code is scored and I’m told that my QR score is 30. The system prompts me for a photo of the object I scanned. I decline since this was an ID card. I also decline geolocation because it is in my wallet. The system adds the 30 points to my total score and records a hash of the QR code. I then see some sticker on a pole. I scan it and am told it is worth 1000 points! I record the geolocation and take a photo of the pole and save it to my account. 1000 points wow. Then I see that other users have found this pole as well. So I open the map for nearby QR codes and I see something worth 10000 is 100 meters away so I’m going to head on over there! 
+I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a new QR code and I use the phone camera to add the QR code. The QR code is scored and I’m told that my QR score is 30. The system prompts me for a photo of the object I scanned. I decline since this was an ID card. I also decline geolocation because it is in my wallet. The system adds the 30 points to my total score and records a hash of the QR code. I then see some sticker on a pole. I scan it and am told it is worth 1000 points! I record the geolocation and take a photo of the pole and save it to my account. 1000 points wow. Then I see that other users have found this pole as well. So I open the map for nearby QR codes and I see something worth 10000 is 100 meters away so I’m going to head on over there!
+
 # User Story
 ## [Player](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APlayer+)
 ### US 01.01.01
@@ -55,3 +56,45 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 ## [Owner](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3AOwner)
 ### US 09.01.01 
  * As an owner, I don’t want to store big images online.
+
+# Scoring System
+First, we calculate a SHA-256 hash of the QR code contents.  
+Example:  
+QR code contents: BFG5DGW54  
+Calculating SHA-256 hash:  
+@slate:~$ echo BFG5DGW54 | sha256sum  
+696ce4dbd7bb57cbfe58b64f530f428b74999cb37e2ee60980490cd9552de3a6  
+Then, based on the hexadecimal representation of the sha256, the score is calculated in the following way:  
+a "0" is 1 point  
+Many 0 in a row are multiplied by 20^(n-1) whereby n is the number of repeats  
+00 - 20^1 - 20  
+000 - 20^2 - 400  
+0000 - 20^3 - 8000  
+Same for other numbers  
+11 - 1  
+111 - 1  
+1111 - 1  
+22 - 2  
+222 - 4  
+2222 - 8  
+99 - 9  
+999 - 81  
+aa - 10  
+aaa - 100  
+ff - 15  
+fff - 225  
+So the best QR code would be made of all 0s or higher digits  
+For the QR code above  
+696ce4dbd7bb57cbfe58b64f530f428b74999cb37e2ee60980490cd9552de3a6  
+Let’s find the repeated digits  
+echo BFG5DGW54 | sha256sum | perl -lpe 'print "$1$2" while /([0-9a-f])(\1+)/g'  
+bb  
+999  
+ee  
+55  
+And calculate the score  
+bb - 11  
+999 - 9^2 - 81  
+ee - 14  
+55 - 5  
+Score: 11 + 81 + 14 + 5 = 111  
