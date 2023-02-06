@@ -83,7 +83,7 @@ You can use larger dictionaries, but given the same hash you should come up with
 * As an owner, I don’t want to store big images online.
 
 # Scoring System
-First, we calculate a SHA-256 hash of the QR code contents.  
+> First, we calculate a SHA-256 hash of the QR code contents.  
 Example:  
 QR code contents: BFG5DGW54  
 Calculating SHA-256 hash:  
