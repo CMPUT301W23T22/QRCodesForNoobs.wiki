@@ -3,7 +3,7 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 # User Story
 ## Player
 US 01.01.01
- * As a player, I want to add new QR codes to my account.   
+ * As a player, I want to add new QR codes to my account.  *   
 US 01.02.01
  * As a player, I want to see what QR codes I have added to my account.
 US 01.03.01
