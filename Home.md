@@ -8,6 +8,7 @@ TODO
 # Testing 
 TODO
 # Members
+[Members](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Introduction)
 
 
 
