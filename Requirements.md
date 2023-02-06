@@ -44,6 +44,25 @@ hot FroLoMegaSonicShark
 You can use larger dictionaries, but given the same hash you should come up with the same name.  
 ### US 02.06.01
 * As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
+> Example:
+Given the first 6 bits of a hash we can make up a name:  
+bit 0: draw closed eyes, draw bright eyes    
+bit 1: draw mean eyebrows, draw no eyebrows  
+bit 2: draw round face, draw square face  
+bit 3: draw big nose, draw no nose  
+bit 4: draw smile, draw frown  
+bit 5: draw ears, draw no ears  
+So given 000000b  
+draw closed eyes, draw mean eyebrows, draw round face, draw big nose, draw smile, draw ears  
+   ____
+  /    \
+\| _  _ |/
+@|  ||  |@
+/| ,`` ,|\
+ |      |
+ | `--` |
+  \____/
+You can use larger dictionaries, but given the same hash you should come up with the same visualization.  
 ## [Player profile](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Player+Profile%22)
 ### US 04.01.01
 * As a player, I want a profile with a unique username and my contact information.
