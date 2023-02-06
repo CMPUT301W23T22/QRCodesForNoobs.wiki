@@ -28,7 +28,20 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 * As a player, I want to see that other players have scanned the same QR code.
 ### US 02.05.01
 * As a player, I want QR codes to have a unique human readable name.  
- * Example:
+  * Example:  
+> You can make up any naming system you want. Here's an example with dictionaries.
+Given the first 6 bits of a hash we can make up a name:  
+bit 0: cool, hot  
+bit 1: Fro, Glo  
+bit 2: Mo, Lo  
+bit 3: Mega, Ultra  
+bit 4: Spectral, Sonic  
+bit 5: Crab, Shark  
+So given 000000b  
+cool FroMoMegaSpectralCrab  
+So given 101011b  
+hot FroLoMegaSonicShark  
+You can use larger dictionaries, but given the same hash you should come up with the same name.  
 ### US 02.06.01
 * As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
 ## [Player profile](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Player+Profile%22)
