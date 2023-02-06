@@ -54,14 +54,14 @@ bit 4: draw smile, draw frown
 bit 5: draw ears, draw no ears  
 So given 000000b  
 draw closed eyes, draw mean eyebrows, draw round face, draw big nose, draw smile, draw ears  
-   ____
+  `____
   /    \
 \| _  _ |/
 @|  ||  |@
 /| ,`` ,|\
  |      |
  | `--` |
-  \____/
+  \____/` 
 You can use larger dictionaries, but given the same hash you should come up with the same visualization.  
 ## [Player profile](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Player+Profile%22)
 ### US 04.01.01
