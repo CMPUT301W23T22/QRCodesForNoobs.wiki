@@ -11,8 +11,8 @@ This is a mobile application for Android that allows users to scan QR codes to a
 | Sam Chan | snchan1 | invindus |
 | Manas Nambiar | mnambiar | manasnambiar |
 ## Requirements
-### [Player](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#player)
-### [Game QR Codes](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#game-qr-codes)
+* [Player](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#player)
+* [Game QR Codes](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#game-qr-codes)
 ### [Player profile](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#player-profile)
 ### [Searching](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#searching)
 ### [Location](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Requirements#location)
