@@ -10,9 +10,9 @@ This is a mobile application for Android that allows users to scan QR codes to a
 | Reynel Michel Guerra-Pavez | guerrapa | guerrapavez |
 | Sam Chan | snchan1 | invindus |
 | Manas Nambiar | mnambiar | manasnambiar |
-# How to install and run
+## [Requirements](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Introduction)
+## How to install and run
 TODO
-# [Introduction](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Introduction)
 
 
 
