@@ -4,58 +4,59 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 # User Story
 ## [Player](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APlayer+)
 ### US 01.01.01
- * As a player, I want to add new QR codes to my account. 
+* As a player, I want to add new QR codes to my account. 
 ### US 01.02.01
- * As a player, I want to see what QR codes I have added to my account.
+* As a player, I want to see what QR codes I have added to my account.
 ### US 01.03.01
- * As a player, I want to remove QR codes from my account.
+* As a player, I want to remove QR codes from my account.
 ### US 01.04.01
- * As a player, I want to see my highest and lowest scoring QR codes.
+* As a player, I want to see my highest and lowest scoring QR codes.
 ### US 01.05.01
- * As a player, I want to see the sum of scores of QR codes that I have scanned.
+* As a player, I want to see the sum of scores of QR codes that I have scanned.
 ### US 01.06.01
- * As a player, I want to see the total number of QR codes that I have scanned.
+* As a player, I want to see the total number of QR codes that I have scanned.
 ### US 01.07.01
- * As a player, I want to see other player’s profiles
+* As a player, I want to see other player’s profiles
 ## [Game QR Codes](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Game+QR+Codes%22)
 ### US 02.01.01
- * As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
+* As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 ### US 02.02.01
- * As a player, I want to be able to comment on QR codes.
+* As a player, I want to be able to comment on QR codes.
 ### US 02.03.01
- * As a player, I want to be able to browse QR codes that other players have scanned.
+* As a player, I want to be able to browse QR codes that other players have scanned.
 ### US 02.04.01
- * As a player, I want to see that other players have scanned the same QR code.
+* As a player, I want to see that other players have scanned the same QR code.
 ### US 02.05.01
- * As a player, I want QR codes to have a unique human readable name.
+* As a player, I want QR codes to have a unique human readable name.  
+ * Example:
 ### US 02.06.01
- * As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
+* As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
 ## [Player profile](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Player+Profile%22)
 ### US 04.01.01
- * As a player, I want a profile with a unique username and my contact information.
+* As a player, I want a profile with a unique username and my contact information.
 ### US 04.02.01 
- * As a player, I do not want to log into my application using a username and password as my device can identify me.
+* As a player, I do not want to log into my application using a username and password as my device can identify me.
 ## [Searching](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3ASearching)
 ### US 05.01.01
- * As a player, I want to search for other players by username.
+* As a player, I want to search for other players by username.
 ### US 05.02.01
- * As a player, I want to search for nearby QR codes by using geolocation.
+* As a player, I want to search for nearby QR codes by using geolocation.
 ## [Location](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3ALocation)
 ### US 06.01.01
- * As a player, I want to see a map of geo-locations of nearby QR codes.
+* As a player, I want to see a map of geo-locations of nearby QR codes.
 ## [Scoring](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3AScoring)
 ### US 07.01.01
- * As a player, I want to see game-wide high scores of all players.
+* As a player, I want to see game-wide high scores of all players.
 ### US 07.02.01
- * As a player, I want an estimate of my ranking for the highest scoring unique QR code.
+* As a player, I want an estimate of my ranking for the highest scoring unique QR code.
 ## [Privacy](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APrivacy)
 ### US 08.01.01
- * As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
+* As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 ### US 08.02.01
- * As a player, I want to be able to decline recording geolocation for privacy reasons.
+* As a player, I want to be able to decline recording geolocation for privacy reasons.
 ## [Owner](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3AOwner)
 ### US 09.01.01 
- * As an owner, I don’t want to store big images online.
+* As an owner, I don’t want to store big images online.
 
 # Scoring System
 First, we calculate a SHA-256 hash of the QR code contents.  
