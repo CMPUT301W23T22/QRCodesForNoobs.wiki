@@ -58,12 +58,10 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
  * As an owner, I don’t want to store big images online.
 
 # Scoring System
- First, we calculate a SHA-256 hash of the QR code contents.  
+First, we calculate a SHA-256 hash of the QR code contents.  
 Example:  
 QR code contents: BFG5DGW54  
 Calculating SHA-256 hash:  
-
-***
 @slate:~$ echo BFG5DGW54 | sha256sum  
 696ce4dbd7bb57cbfe58b64f530f428b74999cb37e2ee60980490cd9552de3a6  
 Then, based on the hexadecimal representation of the sha256, the score is calculated in the following way:  
