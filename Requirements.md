@@ -9,15 +9,20 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 ### US 01.02.01 
 > Story point: S, Risk level: L
 * As a player, I want to see what QR codes I have added to my account.
-### US 01.03.01 (Story point: S, Risk level: L)
+### US 01.03.01 
+> Story point: S, Risk level: L
 * As a player, I want to remove QR codes from my account.
-### US 01.04.01 (Story point: S, Risk level: L)
+### US 01.04.01 
+> Story point: S, Risk level: L
 * As a player, I want to see my highest and lowest scoring QR codes.
-### US 01.05.01 (Story point: S, Risk level: L)
+### US 01.05.01 
+> Story point: S, Risk level: L
 * As a player, I want to see the sum of scores of QR codes that I have scanned.
-### US 01.06.01 (Story point: S, Risk level: L)
+### US 01.06.01 
+> Story point: S, Risk level: L
 * As a player, I want to see the total number of QR codes that I have scanned.
-### US 01.07.01 (Story point: M, Risk level: M)
+### US 01.07.01 
+> Story point: S, Risk level: M
 * As a player, I want to see other player’s profiles
 ## [Game QR Codes](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Game+QR+Codes%22)
 ### US 02.01.01
