@@ -4,9 +4,10 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 # User Story
 ## [Player](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APlayer+)
 ### US 01.01.01
-* As a player, I want to add new QR codes to my account. 
 > Story point: S, Risk level: L
-### US 01.02.01 (Story point: S, Risk level: L)
+* As a player, I want to add new QR codes to my account. 
+### US 01.02.01 
+> Story point: S, Risk level: L
 * As a player, I want to see what QR codes I have added to my account.
 ### US 01.03.01 (Story point: S, Risk level: L)
 * As a player, I want to remove QR codes from my account.
