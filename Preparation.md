@@ -20,9 +20,6 @@ TODO
 | Scan codes | Photo |
 | Send geolocation to map | Map |
 | Identify player | Account |
-| | 
-| | 
-| | 
 <table>
     <tr>
         <td colspan="2">
