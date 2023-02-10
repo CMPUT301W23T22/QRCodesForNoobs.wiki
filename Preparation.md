@@ -2,9 +2,12 @@
 TODO
 
 # CRC cards
-|thomas        |              |
-|-------------|--------------|
-|Responsibility|Collaboration|
+| Class | Player |
+| :---: | :---: |
+| Responsibilities | Collaborators |
+| :---: | :---: |
+| Find QR codes to save to their account |
+
 
 <table>
     <tr>
