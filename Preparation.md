@@ -2,6 +2,10 @@
 TODO
 
 # CRC cards
+| Class  | System |
+| :---: | :---: |
+| 
+
 |Class        |              |
 |-------------|--------------|
 |Responsibility|Collaboration|
