@@ -3,10 +3,10 @@ TODO
 
 # CRC cards
 | Class | Player |
-| :---: | :---: |
+| :--- | :--- |
 | Responsibilities | Collaborators |
-| Find QR codes to save to their account 
-Save photo and location  
+| Find QR codes to save to their account |
+| Save photo and location | 
 Leave comment on QR codes  
 Has an account  |
 
