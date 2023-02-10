@@ -2,15 +2,27 @@
 TODO
 
 # CRC cards
-| **Class** | _Player_ |
+| _Class_ | **Player** |
 | :--- | :--- |
-| **Responsibilities** | **Collaborators** |
-| 1. Find QR codes to save to their account | 1. QR Account |
-| 2. Save photo and location | 2. Map |
-| 3. Leave comment on QR codes | 3. Photo |
-| 4. Has an account  | 4. Account |
+| _Responsibilities_ | _Collaborators_ |
+| Scan codes to save to their account | Account |
+| Save photo and location | Map |
+| Leave comment on QR codes | Photo |
+| Has an account  | Account |
+| | Scannable code
+| | Comment  
 
+***
 
+| _Class_ | **Device** |
+| :--- | :--- |
+| _Responsibilities_ | _Collaborators_ |
+| Scan codes | Photo |
+| Send geolocation to map | Map |
+| Identify player | Account |
+| | 
+| | 
+| | 
 <table>
     <tr>
         <td colspan="2">
