@@ -2,13 +2,13 @@
 TODO
 
 # CRC cards
-| Class | Player |
+| **Class** | _Player_ |
 | :--- | :--- |
-| Responsibilities | Collaborators |
-| Find QR codes to save to their account |
-| Save photo and location | 
-Leave comment on QR codes  
-Has an account  |
+| **Responsibilities** | **Collaborators** |
+| 1. Find QR codes to save to their account | 1. QR Account |
+| 2. Save photo and location | 2. Map |
+| 3. Leave comment on QR codes | 3. Photo |
+| 4. Has an account  | 4. Account |
 
 
 <table>
