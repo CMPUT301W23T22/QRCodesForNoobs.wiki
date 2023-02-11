@@ -3,6 +3,17 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 
 # User Story
 ## [Player](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APlayer+)
+> Legend:
+> * Story point:
+>   * S: small
+>   * M: medium
+>   * L: large
+>   * XL: extra large
+> * Risk level:
+>   * L: low
+>   * M: medium
+>   * H: high
+
 ### US 01.01.01
 > Story point: S, Risk level: L
 * As a player, I want to add new QR codes to my account. 
