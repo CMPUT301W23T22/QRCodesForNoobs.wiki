@@ -1,6 +1,5 @@
-# How our repo will look like
-
-
+# Repo Structure
+[Repo Structure.pdf](https://github.com/CMPUT301W23T22/QRCodesForNoobs/files/10712740/Repo.Structure.pdf)
 
 # GITHUB CHEATSHEET
 **DO NOT BE SHY TO ASK QUESTION, GIT IS SCARY AT FIRST BUT FRIENDLY AFTER AWHILE** 
