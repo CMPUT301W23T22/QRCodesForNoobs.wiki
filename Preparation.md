@@ -5,10 +5,10 @@ TODO
 | **Player** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Scan codes to save to their account | Account |
+| Scan codes and save to their account | Account |
 | Save photo and location | Map |
 | Leave comment on scanned codes | Photo |
-| Has an account  | Scannable code |
+| Own an account  | Scannable code |
 | | Comment  
 
 ***
@@ -26,7 +26,7 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent location of scannable codes | Device |
-| | Scannable codes |
+| | Scannable code |
 | | Map |
 
 ***
@@ -43,12 +43,12 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represents a comment | Scannable code |
-| | Account |
+| Could be read by players | Account |
 
 | **Scannable code** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent a scannable code | Player |
+| Represent a QR code or a barcode | Player |
 | Get hashed | Map |
 | Has a geolocation | Photo |
 | | Util |
@@ -79,7 +79,6 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent the picture at which codes are scanned | Player |
-| Store collected scannable codes | Scannable Code |
 
 ***
 
