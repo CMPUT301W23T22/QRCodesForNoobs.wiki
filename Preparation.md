@@ -2,7 +2,7 @@
 TODO
 
 # CRC cards
-| **Player** |
+| **Player** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Scan codes to save to their account | Account |
@@ -13,7 +13,7 @@ TODO
 
 ***
 
-| **Device** |
+| **Device** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Scan codes | Photo |
@@ -22,7 +22,7 @@ TODO
 
 ***
 
-| **Geolocation** |
+| **Geolocation** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent location of scannable codes | Device |
@@ -31,7 +31,7 @@ TODO
 
 ***
 
-| **Util** |
+| **Util** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Calculate scannable codes score | Scannable code|
@@ -39,13 +39,13 @@ TODO
 
 ***
 
-| **Comment** |
+| **Comment** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represents a comment | Scannable code |
 | | Account |
 
-| **Scannable code** |
+| **Scannable code** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent a scannable code | Player |
@@ -56,7 +56,7 @@ TODO
 
 ***
 
-| **Leaderboard** |
+| **Leaderboard** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | List the ranking of players | Account |
@@ -66,7 +66,7 @@ TODO
 
 ***
 
-| **Account** |
+| **Account** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent account of player | Player |
@@ -75,7 +75,7 @@ TODO
 
 ***
 
-| **Photo** |
+| **Photo** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent the picture at which codes are scanned | Player |
@@ -83,7 +83,7 @@ TODO
 
 ***
 
-| **Map** |
+| **Map** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Represent a map in which scannable codes are displayed | Scannable Code |
@@ -91,7 +91,7 @@ TODO
 
 ***
 
-| **Region** |
+| **Region** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Area on map | Map |
