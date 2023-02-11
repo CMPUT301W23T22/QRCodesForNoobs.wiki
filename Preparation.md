@@ -7,7 +7,7 @@ TODO
 | _Responsibilities_ | _Collaborators_ |
 | Scan codes to save to their account | Account |
 | Save photo and location | Map |
-| Leave comment on QR codes | Photo |
+| Leave comment on scanned codes | Photo |
 | Has an account  | Scannable code |
 | | Comment  
 
