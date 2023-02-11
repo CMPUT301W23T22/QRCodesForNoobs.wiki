@@ -1,5 +1,5 @@
 # Repo Structure
-[Repo Structure.pdf](https://github.com/CMPUT301W23T22/QRCodesForNoobs/files/10712740/Repo.Structure.pdf)
+![image](https://user-images.githubusercontent.com/55634251/218243044-748ff862-4a43-443c-9c5b-da7a96090d08.png)
 
 # GITHUB CHEATSHEET
 **DO NOT BE SHY TO ASK QUESTION, GIT IS SCARY AT FIRST BUT FRIENDLY AFTER AWHILE** 
