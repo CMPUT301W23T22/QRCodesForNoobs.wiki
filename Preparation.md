@@ -35,7 +35,7 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Calculate scannable codes score | Scannable code|
-| Assign name to scannable code |
+| Assign human readable name to scannable code |
 
 ***
 
