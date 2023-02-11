@@ -1,3 +1,6 @@
+# Question for Ruilin:  
+**none for now**
+
 # Meeting 1 (January 25th, 2023)
 * Meet & Greet between members and TA
 * Go through the requirements of project part 2
