@@ -94,6 +94,7 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Area on map | Map |
-| Has a localized list of code | Device |
+| Has a localized list of scannable codes | Device |
+| | Scannable Code |
 
 ***
