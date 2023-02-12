@@ -41,11 +41,11 @@ TODO
 | **Scannable code** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent a QR code or a barcode | Player |
-| Get hashed | Map |
-| Has a geolocation | Photo |
-| | Util |
-| | Geolocation |
+| Scanned, saved, read by player | Player |
+| Has its own geolocation | Geolocation |
+| Processed by processor | Processor |
+| Has comments on it | Comment |
+| Be displayed on the map | Map |
 
 ***
 
