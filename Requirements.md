@@ -37,13 +37,13 @@ I open my QRHunter app. I see a QR code in my wallet. I indicate I want to add a
 * As a player, I want to see other player’s profiles
 ## [Game QR Codes](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3A%22Game+QR+Codes%22)
 ### US 02.01.01
-> Story point: L, Risk level: M
+> Story point: L, Risk level: H
 * As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 ### US 02.02.01
 > Story point: M, Risk level: M
 * As a player, I want to be able to comment on QR codes.
 ### US 02.03.01
-> Story point: M, Risk level: M
+> Story point: L, Risk level: M
 * As a player, I want to be able to browse QR codes that other players have scanned.
 ### US 02.04.01
 > Story point: S, Risk level: L
