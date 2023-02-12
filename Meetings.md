@@ -1,5 +1,5 @@
 # Question for Ruilin:  
-**none for now**
+none for now
 
 # Meeting 1 (January 25th, 2023)
 * Meet & Greet between members and TA
