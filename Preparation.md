@@ -14,21 +14,12 @@ TODO
 
 ***
 
-| **Device** | |
-| :--- | :--- |
-| _Responsibilities_ | _Collaborators_ |
-| Scan codes | Photo |
-| Send geolocation to map | Map |
-| Identify player | Account |
-
-***
-
 | **Geolocation** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent location of scannable codes | Device |
-| | Scannable code |
-| | Map |
+| Represent location of scannable codes and player | Scannable Code, Player |
+| Be processed by map | Map |
+| Represent boundary of a region | Region |
 
 ***
 
