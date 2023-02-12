@@ -91,7 +91,7 @@ You can use larger dictionaries, but given the same hash you should come up with
 > Story point: M, Risk level: L
 * As a player, I want to search for other players by username.
 ### US 05.02.01
-> Story point: L, Risk level: M
+> Story point: L, Risk level: H
 * As a player, I want to search for nearby QR codes by using geolocation.
 ## [Location](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3ALocation)
 ### US 06.01.01
