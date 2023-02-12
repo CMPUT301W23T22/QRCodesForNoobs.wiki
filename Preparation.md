@@ -42,6 +42,7 @@ TODO
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
 | Scanned, saved, read by player | Player |
+| Part of account information | Account |
 | Has its own geolocation | Geolocation |
 | Processed by processor | Processor |
 | Has comments on it | Comment |
@@ -52,10 +53,8 @@ TODO
 | **Leaderboard** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| List the ranking of players | Account |
-| Estimate rank of current account ranking| Scannable Code |
-| | Player |
-| | Geolocation |
+| List the ranking of players | Player |
+| Communicate with region | Region |
 
 ***
 
@@ -64,14 +63,13 @@ TODO
 | _Responsibilities_ | _Collaborators_ |
 | Represent account of player | Player |
 | Store collected scannable codes | Scannable Code |
-| | Device |
 
 ***
 
 | **Photo** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent the picture at which codes are scanned | Player |
+| Represent the place at which player have scanned the code | Scannable Code, Player |
 
 ***
 
