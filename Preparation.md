@@ -5,7 +5,6 @@ TODO
 | **Player** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Use device | Device |
 | Access geolocation | Geolocation |
 | Read and write comments | Comment |
 | Scan and save codes | Scannable Code |
@@ -69,23 +68,26 @@ TODO
 | **Photo** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent the place at which player have scanned the code | Scannable Code, Player |
+| Taken by player | Player |
+| Possibly part of a code | Scannable Code |
 
 ***
 
 | **Map** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represent a map in which scannable codes are displayed | Scannable Code |
-| Display device location | Device |
+| Display current player position | Player |
+| Display nearby codes | Scannable Code |
+| Has multiple regions | Region |
 
 ***
 
 | **Region** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Area on map | Map |
-| Has a localized list of scannable codes | Device |
-| | Scannable Code |
+| Has a localized list of scannable codes | Scannable Code |
+| Has its own geolocation boundary | Geolocation |
+| Used in leaderboard | Leaderboard |
+| Displayed on map | Map |
 
 ***
