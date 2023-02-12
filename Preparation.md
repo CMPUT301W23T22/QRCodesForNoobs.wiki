@@ -1,5 +1,5 @@
 # UI & Storyboard
-TODO
+![](https://github.com/CMPUT301W23T22/QRCodesForNoobs/blob/main/images/UI%20%26%20StoryBoard%20v1.0.png)
 
 # CRC cards
 | **Player** | |
