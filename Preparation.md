@@ -5,11 +5,12 @@ TODO
 | **Player** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Scan codes and save to their account | Account |
-| Save photo and location | Map |
-| Leave comment on scanned codes | Photo |
-| Own an account  | Scannable code |
-| | Comment  
+| Use device | Device |
+| Access geolocation | Geolocation |
+| Read and write comments | Comment |
+| Scan and save codes | Scannable Code |
+| Access and be part of leaderboard | Leaderboard |
+| Access and modify account | Account |
 
 ***
 
