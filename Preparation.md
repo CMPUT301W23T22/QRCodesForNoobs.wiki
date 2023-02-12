@@ -1,4 +1,6 @@
 # UI & Storyboard
+## Story Board Screen Descriptions
+![](https://github.com/CMPUT301W23T22/QRCodesForNoobs/blob/thomas/images/UI%20%26%20StoryBoard%20Description%20v1.0.png)
 ## User Interface Flow
 ![](https://github.com/CMPUT301W23T22/QRCodesForNoobs/blob/main/images/UI%20%26%20StoryBoard%20v1.0.png)
 
