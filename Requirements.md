@@ -91,7 +91,7 @@ You can use larger dictionaries, but given the same hash you should come up with
 > Story point: M, Risk level: L
 * As a player, I want to search for other players by username.
 ### US 05.02.01
-> Story point: L, Risk level: H
+> Story point: L, Risk level: M
 * As a player, I want to search for nearby QR codes by using geolocation.
 ## [Location](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3ALocation)
 ### US 06.01.01
@@ -99,21 +99,21 @@ You can use larger dictionaries, but given the same hash you should come up with
 * As a player, I want to see a map of geo-locations of nearby QR codes.
 ## [Scoring](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3AScoring)
 ### US 07.01.01
-> Story point: S, Risk level: L
+> Story point: M, Risk level: L
 * As a player, I want to see game-wide high scores of all players.
 ### US 07.02.01
-> Story point: S, Risk level: L
+> Story point: M, Risk level: L
 * As a player, I want an estimate of my ranking for the highest scoring unique QR code.
 ## [Privacy](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3APrivacy)
 ### US 08.01.01
 > Story point: L, Risk level: M
 * As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 ### US 08.02.01
-> Story point: L, Risk level: L
+> Story point: S, Risk level: L
 * As a player, I want to be able to decline recording geolocation for privacy reasons.
 ## [Owner](https://github.com/orgs/CMPUT301W23T22/projects/1/views/1?filterQuery=label%3AOwner)
 ### US 09.01.01 
-> Story point: L, Risk level: L
+> Story point: S, Risk level: L
 * As an owner, I don’t want to store big images online.
 
 # Scoring System
