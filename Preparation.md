@@ -33,8 +33,10 @@ TODO
 | **Comment** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Represents a comment | Scannable code |
-| Could be read by players | Account |
+| Created and read by player | Player |
+| Represents a comment that has been made on a code | Scannable code |
+
+*** 
 
 | **Scannable code** | |
 | :--- | :--- |
