@@ -23,11 +23,10 @@ TODO
 
 ***
 
-| **Util** | |
+| **Processor** | |
 | :--- | :--- |
 | _Responsibilities_ | _Collaborators_ |
-| Calculate scannable codes score | Scannable code|
-| Assign human readable name to scannable code |
+| Calculate scores and translate codes into human readable name | Scannable Code |
 
 ***
 
