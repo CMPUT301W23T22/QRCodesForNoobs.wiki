@@ -15,6 +15,7 @@ This is a mobile application for Android that allows users to scan QR codes to a
 * [UI & Storyboard](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Preparation#ui--storyboard)
 * [CRC cards](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Preparation#crc-cards)
 ## [Meetings](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Meetings)
+## [Backlogs](https://github.com/orgs/CMPUT301W23T22/projects/1)
 ## [Git tips & tricks](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Git-tips-&-tricks)
 ## Team members
 | Name  | CCID  | GitHub Username  |
