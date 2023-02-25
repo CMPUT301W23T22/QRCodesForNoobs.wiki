@@ -4,6 +4,12 @@
 # GITHUB CHEATSHEET
 **DO NOT BE SHY TO ASK QUESTION, GIT IS SCARY AT FIRST BUT FRIENDLY AFTER AWHILE** 
 
+**BEFORE CREATING A PR MAKE SURE YOUR BRANCH IS MERGED WITH THE MOST UP-TO-DATE DEV**
+> git fetch --all  
+> git merge origin/dev  
+> (resolve conflict if exist, if there are any you will have to commit these changes before creating the pr)     
+
+
 **updating remote/origin pointers:**
 
 > git fetch --all (this will only update the remote/origin pointers your code will not changed)
