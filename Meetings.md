@@ -1,5 +1,5 @@
 # Question for Ruilin:  
-none for now
+AUTH on firebase side? Since no login & password.
 
 # Meeting 1 (January 25th, 2023)
 * Meet & Greet between members and TA
