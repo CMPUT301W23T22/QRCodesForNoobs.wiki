@@ -1,6 +1,3 @@
-# Question for Ruilin:  
-AUTH on firebase side? Since no login & password.
-
 # Meeting 1 (January 25th, 2023)
 * Meet & Greet between members and TA
 * Go through the requirements of project part 2
@@ -15,3 +12,12 @@ AUTH on firebase side? Since no login & password.
   * GitHub wiki & projects have been set up with CRC cards, UI storyboard, etc. 
   * Raised concerns about prioritizing project requirements rather than UI. 
   * Plans for team's approach moving forward with project. 
+# Meeting 4 (March 01, 2023)
+* Discussed key options for firebase
+* Discussed authentication requirement for firebase
+* Discussed progress on project over reading week
+* Discussed how to organize codes/players in the database
+  * each player having a list of codes will make the player class very big
+# Meeting 5 (March 08 2023)
+* Reported progress
+* Discussed javadocs and testing
