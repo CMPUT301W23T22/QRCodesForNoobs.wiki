@@ -3,7 +3,8 @@
 ![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/73728946/224591279-7d59bcbd-45d8-4207-a16c-9cf80f87196b.png)
 
 ## User Interface Flow
-![](https://github.com/CMPUT301W23T22/QRCodesForNoobs/blob/main/images/UI%20%26%20StoryBoard%20v1.0.png)
+![CMPUT301 UI Storyboard- Halfway Checkpoint  UI FLOW drawio](https://user-images.githubusercontent.com/73728946/224600018-681683ac-6026-4ca9-9693-94c739eb524a.png)
+
 
 # CRC cards
 | **Player** | |
