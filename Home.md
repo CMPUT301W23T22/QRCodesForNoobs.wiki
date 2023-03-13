@@ -14,6 +14,7 @@ This is a mobile application for Android that allows users to scan QR codes to a
 ## Preparation
 * [UI & Storyboard](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Preparation#ui--storyboard)
 * [CRC cards](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Preparation#crc-cards)
+* [UML](https://app.genmymodel.com/editor/edit/_L2pCYMFUEe2iMaDbHjOx0Q#) _(Note: this link to external link since the interactive environment (zoom in/out) makes it much easier to view the UML diagram)_
 ## [Meetings](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Meetings)
 ## [Backlogs](https://github.com/orgs/CMPUT301W23T22/projects/1)
 ## [Git tips & tricks](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Git-tips-&-tricks)
