@@ -21,3 +21,8 @@
 # Meeting 5 (March 08 2023)
 * Reported progress
 * Discussed javadocs and testing
+# Meeting 6 (March 15 2023)
+* Final presentation -- April 5th -- 5 minutes
+* Showed Demo
+* Hybrid meetings
+* Confirmed to only show the most recent geolocation photo for a Creature.
