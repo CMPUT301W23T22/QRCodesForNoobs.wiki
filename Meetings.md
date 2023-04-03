@@ -25,4 +25,11 @@
 * Final presentation -- April 5th -- 5 minutes
 * Showed Demo
 * Hybrid meetings
-* Confirmed to only show the most recent geolocation photo for a Creature.
+* Confirmed to only show the most recent geolocation photo for a Creature.  
+# Meeting 7 (March 22 2023)
+* SuccessfulSignIn test didnt build (Samsung S20)
+* Have a live demo video ready in case app has issues at presentation time  
+Meeting 8 (March 29 2023)
+* normal update, checking progress
+* 5 min presentattion 
+* 1 min q&a + 4 min demo#  
