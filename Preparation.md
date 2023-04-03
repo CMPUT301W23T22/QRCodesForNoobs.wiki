@@ -1,7 +1,6 @@
 # UI & Storyboard
 ## Story Board Screen Descriptions
-![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/55634251/229603172-7f5e93f1-e775-4645-9a07-2a129a9a0b3f.png)
-
+![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/55634251/229607874-00e4ce10-6697-451f-aac1-6652e517fad0.png)
 
 ## User Interface Flow
 ![CMPUT301 UI Storyboard- FINAL CHECKPOINT  UI FLOW drawio](https://user-images.githubusercontent.com/55634251/229603234-7c6af7cd-8cf7-40ae-aaf2-50094de4f7e8.png)
