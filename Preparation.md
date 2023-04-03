@@ -3,7 +3,7 @@
 ![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/55634251/229607874-00e4ce10-6697-451f-aac1-6652e517fad0.png)
 
 ## User Interface Flow
-![CMPUT301 UI Storyboard- FINAL CHECKPOINT  UI FLOW drawio](https://user-images.githubusercontent.com/55634251/229603234-7c6af7cd-8cf7-40ae-aaf2-50094de4f7e8.png)
+![CMPUT301 UI Storyboard- FINAL CHECKPOINT  UI FLOW drawio](https://user-images.githubusercontent.com/55634251/229613087-bb356f53-a1aa-468d-9725-9142e391d341.png)
 
 
 
