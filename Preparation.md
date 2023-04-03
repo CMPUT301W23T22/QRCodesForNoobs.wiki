@@ -1,9 +1,11 @@
 # UI & Storyboard
 ## Story Board Screen Descriptions
-![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/73728946/224591279-7d59bcbd-45d8-4207-a16c-9cf80f87196b.png)
+![CMPUT301 UI Storyboard-STORYBOARD drawio](https://user-images.githubusercontent.com/55634251/229603172-7f5e93f1-e775-4645-9a07-2a129a9a0b3f.png)
+
 
 ## User Interface Flow
-![CMPUT301 UI Storyboard- Halfway Checkpoint  UI FLOW drawio](https://user-images.githubusercontent.com/73728946/224600018-681683ac-6026-4ca9-9693-94c739eb524a.png)
+![CMPUT301 UI Storyboard- FINAL CHECKPOINT  UI FLOW drawio](https://user-images.githubusercontent.com/55634251/229603234-7c6af7cd-8cf7-40ae-aaf2-50094de4f7e8.png)
+
 
 
 # CRC cards
