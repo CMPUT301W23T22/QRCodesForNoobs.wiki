@@ -32,4 +32,4 @@
 # Meeting 8 (March 29 2023)
 * normal update, checking progress
 * 5 min presentattion 
-* 1 min q&a + 4 min demo#  
+* 1 min q&a + 4 min demo  
